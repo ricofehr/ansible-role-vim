@@ -11,7 +11,7 @@
 
 ## 3. Live check
 
-- [ ] 3.1 On the PR: `Ansible Lint` runs on a `yakir-ansible-role-vim` runner pod and passes
+- [x] 3.1 On the PR: `Ansible Lint` runs on a `yakir-ansible-role-vim` runner pod and passes Done: on PR #10, both runs passed on `yakir-ansible-role-vim` runner pods (e.g. `yakir-ansible-role-vim-runner-c4g7p`), profile `production`.
 
 ## 4. Follow-ups asked during review
 
