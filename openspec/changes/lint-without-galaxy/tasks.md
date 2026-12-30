@@ -12,3 +12,7 @@
 ## 3. Live check
 
 - [ ] 3.1 On the PR: `Ansible Lint` runs on a `yakir-ansible-role-vim` runner pod and passes
+
+## 4. Follow-ups asked during review
+
+- [x] 4.1 Add `.github/dependabot.yml` (weekly, minor/patch grouped per ecosystem) for every manifest Dependabot supports; list the uncovered pins in its header. Validated with `check-jsonschema --builtin-schema vendor.dependabot`

@@ -38,3 +38,7 @@ repository runs on `yakir`; the check name stays.
 - `setup-python` downloads Python from GitHub at each run; a GitHub outage still fails the job,
   but GitHub hosts the repository anyway.
 - The job needs the `yakir-ansible-role-vim` scale set; if it is gone the check stays queued.
+
+## Follow-ups
+
+- **Dependabot.** Weekly updates for GitHub Actions, the pip-pinned lint tools and every other supported manifest; Galaxy collections have no Dependabot ecosystem, so they stay manual (with their fallback line).
