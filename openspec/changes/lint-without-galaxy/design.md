@@ -41,4 +41,4 @@ repository runs on `yakir`; the check name stays.
 
 ## Follow-ups
 
-- **Dependabot.** Weekly updates for GitHub Actions, the pip-pinned lint tools and every other supported manifest; Galaxy collections have no Dependabot ecosystem, so they stay manual (with their fallback line).
+- **Dependabot.** Weekly updates for GitHub Actions and the pip-pinned lint tools (`requirements.txt`). The lint needs no Galaxy collection, so nothing else is pinned.
